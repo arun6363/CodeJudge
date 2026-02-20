@@ -1,0 +1,105 @@
+.landing header {
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #020617, #0F172A);
+}
+
+.landing header h1 {
+    font-size: 44px;
+    margin-bottom: 15px;
+}
+
+.landing header p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    color: var(--text-muted);
+}
+
+.landing .header-buttons .btn {
+    display: inline-block;
+    margin-top: 25px;
+    margin-left: 10px;
+    padding: 12px 26px;
+    background: var(--primary);
+    border: none;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.landing section {
+    padding: 70px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.landing .section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 45px;
+}
+
+.landing .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.landing .card {
+    background: var(--bg-card);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.landing .card h3 {
+    margin-bottom: 10px;
+    color: var(--secondary);
+}
+
+.landing .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    text-align: center;
+}
+
+.landing .step {
+    background: var(--bg-card);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.landing .step span {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.landing .cta {
+    width: 100%;
+    background: var(--primary);
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.landing .cta h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.landing footer {
+    background: #020617;
+    text-align: center;
+    padding: 20px;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.landing code {
+    font-family: 'JetBrains Mono', monospace;
+}

@@ -1,0 +1,265 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main page */
+.problempage {
+    display: flex;
+    width: 100vw;
+    height: calc(100vh - 60px);
+    gap: 8px;
+    padding: 10px;
+    border: 1px solid #cbd5e1; /* light gray border */
+    background-color: #f8fafc; /* light background */
+    color: #1e293b; /* default text color */
+}
+
+/* Problem area (left) */
+.problempage .problemarea {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Right area (code editor + output) */
+.problempage .right {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: 100%;
+    gap: 8px;
+}
+
+/* Text area section */
+.problempage .TextArea {
+    flex: 2;
+    height: 60%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #cbd5e1;
+}
+
+/* Top control bar */
+.problempage .controlTab {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    background-color: #f1f5f9; /* light gray top bar */
+    border-bottom: 1px solid #cbd5e1;
+}
+
+/* Filename on left */
+.problempage .filename {
+    font-weight: 500;
+    color: #0284c7; /* blue */
+}
+
+/* Right controls (select + run) */
+.problempage .controls-right {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Language select dropdown */
+.problempage .select {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.problempage .select:focus {
+    outline: none;
+    border-color: #0284c7;
+}
+
+/* Run button */
+.problempage .controls-right .btn {
+    background-color: #22c55e;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.problempage .controls-right .btn:hover {
+    background-color: #16a34a;
+}
+
+/* Code area */
+.problempage .code_Area {
+    flex: 1;
+    padding: 8px;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.problempage .codeArea {
+    width: 100%;
+    height: 100%;
+    resize: none;
+    outline: none;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-size: 14px;
+    font-family: "Fira Code", monospace, system-ui;
+    line-height: 1.5;
+    white-space: pre;
+    overflow-y: auto;
+}
+
+/* Output area */
+.problempage .outputarea {
+    flex: 1;
+    background-color: #f1f5f9;
+    border-radius: 8px;
+    color: #1e293b;
+    padding: 8px;
+    font-family: monospace;
+    overflow-y: auto;
+    border: 1px solid #cbd5e1;
+}
+
+/* Panel */
+.problempage .panel {
+    flex: 1;
+    display: flex;
+    height: 40%;
+    flex-direction: column;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    overflow: hidden;
+}
+
+/* Panel header */
+.problempage .panelHeader {
+    display: flex;
+    gap: 8px;
+    height: 40px;
+    padding: 0px 12px;
+    border-bottom: 1px solid #cbd5e1;
+    color: #0284c7;
+    font-weight: 500;
+    font-size: 14px;
+    /* border: 1px solid black; */
+}
+
+/* Panel textareas */
+.problempage .panelArea {
+    flex: 1;
+    resize: none;
+    border: none;
+    outline: none;
+    padding: 10px;
+    width: 100%;
+    background-color: #f8fafc;
+    color: #1e293b;
+    font-family: "Fira Code", monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: pre;
+    overflow-y: auto;
+}
+
+/* Problem fields */
+.problempage .body .problemheader {
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #1e293b;
+    font-weight: 800;
+    margin-bottom: 10px;
+    border-bottom: 1px solid black;
+}
+
+.problempage .body .fields {
+    margin-bottom: 10px;
+}
+
+.problempage .body .fields .heading {
+    color: black;
+    /* color: #475569; */
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.problempage .body .fields label {
+    display: block;
+    color: #1e293b;
+}
+
+
+.problempage .body .fields .constraints{
+    list-style: none;
+    padding-left :10px;
+    /* text-align: center; */
+    display: block;
+}
+
+
+
+.problempage .body .fields .tags{
+    padding: 4px;
+    list-style: none;
+    display: inline;
+    margin-right: 5px;
+    text-align: center;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+}
+
+.problempage .panelHeader div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 12%;
+    font-size: 16px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.panelArea.errorOutput {
+    height: 100%;
+  color: #dc2626;            /* red text for errors */
+  font-weight: 600;
+  background-color: #fef2f2; /* very light red background */
+  border: 1px solid #f87171;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+
+.problempage  .difficulty.easy{
+    color: var(--success);
+}
+.problempage  .difficulty.medium{
+    color: var(--warning);
+}
+.problempage  .difficulty.hard{
+    color: var(--error);
+}

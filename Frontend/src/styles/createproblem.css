@@ -1,0 +1,127 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.createproblem {
+    width: 50%;
+    height: 100%;
+    margin: 10px auto;
+    border-radius: 20px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+}
+
+.createproblem .header{
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 800;
+    height: 40px;
+    margin: 0px 15px;
+    margin-top: 10px;
+    color: var(--primary);
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border);
+}
+.createproblem .header .save{
+  padding: 0px 20px;
+  border-radius: 6px;
+  border: 2px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: all 0.2s ease;
+}
+
+.createproblem .header .save:hover{
+  background: var(--primary);
+  color: white;
+}
+
+.createproblem .body {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 15px;
+}
+.createproblem .body .fields{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 10px 0px;
+    border-bottom: 1px solid var(--border);
+}
+
+.createproblem .body .fields p{
+    color: var(--error);
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.createproblem .body .fields label{
+    color: var(--secondary);
+    font-size: 16px;
+    font-weight: 500;
+    padding-bottom:10px;
+}
+.createproblem .body .fields input{
+    height: 35px;
+    padding: 0px 10px;
+}
+.createproblem .body .fields select{
+    height: 35px;
+    padding: 0px 10px;
+}
+
+.createproblem .body .fields textarea {
+    height: 100px;
+    padding: 5px 10px;
+}
+
+.createproblem .body .testcases{
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    padding: 10px 0px;
+}
+
+.createproblem .body .testcases button{
+    width: 50%;
+    height: 100%;
+    text-align: center;
+    border: 1px solid var(--border);
+    outline: none;
+    font-size: 16px;
+    font-weight: 400px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.createproblem .body .testcases span{
+    padding-left: 10px;
+    width: 50%;
+}
+
+.createproblem .body .testcases .field-files{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+    height: 35px;
+    border: 1px solid var(--border);
+    outline: none;
+    font-size: 16px;
+    font-weight: 400px;
+    border-radius: 8px;
+    cursor: pointer; 
+}
+
+.createproblem .body .testcases .fields{
+    border-bottom: none;
+}
+
