@@ -179,7 +179,8 @@ print("Welcome to Online Judges - online compiler -- Python!!!")`
         setIsError(false);
         setTab("verdict")
         setresult(response.data)
-        updateSolved();
+        if(response.data.passed === response.data.total_testcases)
+          updateSolved();
         // setTestcases(testcases);
       } catch (err) {
         console.log(err)
@@ -319,7 +320,7 @@ print("Welcome to Online Judges - online compiler -- Python!!!")`
               {/* {console.log(testcases)} */}
               {tab === "testcase" && (testcases ? <Testcase cases={testcases} /> : "No test cases")}
               {tab === "verdict" && (<Verdict result={result} />)}
-              {tab === "output" && (
+              {isError && tab === "output" && (
                 <textarea
                   className={`panelArea ${isError ? "errorOutput" : ""}`}
                   readOnly
