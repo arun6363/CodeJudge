@@ -166,7 +166,7 @@ print("Welcome to Online Judges - online compiler -- Python!!!")`
         id
       })
       console.log(testcase_submit.data);
-      setTestcases(testcase_submit.data)
+      // setTestcases(testcase_submit.data)
 
       try {
         const response = await axios.post(backend_url + "/compiler/run_submissions", {

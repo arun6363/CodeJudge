@@ -18,6 +18,7 @@ export default function AIreviewpage() {
 
     useEffect(()=>{
      async function fetchreview(){
+        console.log(state.code);
         const response = await axios.post(backend_url + "/ai-review",{
           code:state.code,
         })
